@@ -1,0 +1,4 @@
+Checkerboard limiting ratio in 0.0037414437899133384 0.003741443789922896
+Exact repeated edges, interior fractions and d-averages for widths 1 through 64.
+Exact centered spatial traces: Q2=Q4=0, 16 Q6=3 h, 512 Q8=tr(R^2)/V-384 h.
+Finite-test scalar margins verified. No sign certificate for the all-period infimum.

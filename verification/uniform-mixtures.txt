@@ -1,0 +1,8 @@
+Scalar envelope Bernstein depths: 3 14
+Far-flux Bernstein interval and depth: -250 -1 / 250, 1
+Far-flux Bernstein interval and depth: 1 250 / 250, 3
+a 8779399/5000000 slope interval -1.8386838640884086e-08 -1.0572410858544787e-08 curvature floor 0.142195878269019 reference reward 0.24335003868262747
+a 43897/25000 slope interval 1.3444149977494958e-08 2.1258577759834257e-08 curvature floor 0.142195878269019 reference reward 0.24334998868262747
+a 13/10 slope interval -0.07255554201258321 -0.07255553419815543 curvature floor 0.1421958782690299 reference reward 0.3573199886826275
+a 12/5 slope interval 0.10251489538850153 0.10251490320292932 curvature floor 0.14219587826900354 reference reward 0.08231998868262747
+Certified common tangent for every uniform magnetic flux and every filling.

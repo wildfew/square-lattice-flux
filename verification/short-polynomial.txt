@@ -1,0 +1,5 @@
+a 8779399/5000000 active branch False degrees 19 12 positive boxes 3 depth 2
+a 8779399/5000000 active branch True degrees 21 14 positive boxes 10 depth 5
+a 43897/25000 active branch False degrees 19 12 positive boxes 3 depth 2
+a 43897/25000 active branch True degrees 21 14 positive boxes 10 depth 5
+Verified both branches throughout the full spectral and chemical-potential intervals.

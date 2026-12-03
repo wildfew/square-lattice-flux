@@ -1,0 +1,2 @@
+Rectangle integral lower bound, angular average and 0<=y<=8: 79214343910921986719770/604462909807314587353088
+Lower integral exceeds 13/100. See the manuscript for the analytic frequency tail.

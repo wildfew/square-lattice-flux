@@ -1,0 +1,52 @@
+Patterns in coefficient-selection check: 956 smallest ratio 935.03165249121
+The ratio is in millionths of hopping. A negative value would challenge the sufficient test.
+Free plaquette angles (1, 3)
+0 steps 12 ratio 934.47084 d 2.83328 C 0.971816 success True
+1 steps 8 ratio 936.08069 d 3.0 C 1.0 success True
+2 steps 18 ratio 932.07472 d 2.261514 C 0.868238 success True
+3 steps 15 ratio 934.47084 d 2.833277 C 0.971816 success True
+4 steps 10 ratio 934.47084 d 2.833277 C 0.971816 success True
+5 steps 7 ratio 932.07472 d 2.261513 C 0.868238 success True
+Free plaquette angles (1, 5)
+0 steps 17 ratio 934.47084 d 2.833277 C 0.971816 success True
+1 steps 12 ratio 936.08069 d 3.0 C 1.0 success True
+2 steps 19 ratio 7892.36214 d 0.156764 C 0.027664 success True
+3 steps 13 ratio 934.47084 d 2.833278 C 0.971816 success True
+4 steps 11 ratio 936.08069 d 3.0 C 1.0 success True
+5 steps 8 ratio 932.07472 d 2.261514 C 0.868238 success True
+Free plaquette angles (2, 3)
+0 steps 23 ratio 936.08069 d 3.0 C 1.0 success True
+1 steps 10 ratio 934.47084 d 2.833278 C 0.971816 success True
+2 initial optimizer stopped: STOP: TOTAL NO. of ITERATIONS REACHED LIMIT retrying by Powell
+2 steps 3 ratio 3931.9816 d 0.000243 C 1e-05 success True
+3 steps 16 ratio 934.47084 d 2.833278 C 0.971816 success True
+4 steps 13 ratio 936.08069 d 3.0 C 1.0 success True
+5 steps 8 ratio 932.07472 d 2.261514 C 0.868239 success True
+Free plaquette angles (3, 3)
+0 steps 19 ratio 936.08069 d 3.0 C 1.0 success True
+1 steps 8 ratio 934.47084 d 2.833276 C 0.971815 success True
+2 steps 22 ratio 934.47084 d 2.833279 C 0.971816 success True
+3 steps 15 ratio 934.47084 d 2.833278 C 0.971816 success True
+4 steps 11 ratio 934.47084 d 2.833278 C 0.971816 success True
+5 steps 9 ratio 934.47084 d 2.833278 C 0.971816 success True
+Free plaquette angles (4, 3)
+0 steps 20 ratio 936.08069 d 3.0 C 1.0 success True
+1 steps 12 ratio 934.47084 d 2.833279 C 0.971816 success True
+2 steps 21 ratio 932.07472 d 2.261514 C 0.868238 success True
+3 steps 21 ratio 936.08069 d 3.0 C 1.0 success True
+4 steps 9 ratio 932.07472 d 2.261514 C 0.868238 success True
+5 steps 6 ratio 932.07472 d 2.261514 C 0.868238 success True
+Free plaquette angles (4, 4)
+0 steps 26 ratio 936.08069 d 3.0 C 1.0 success True
+1 steps 11 ratio 934.47084 d 2.833279 C 0.971816 success True
+2 steps 21 ratio 932.07472 d 2.261514 C 0.868238 success True
+3 steps 21 ratio 936.08069 d 3.0 C 1.0 success True
+4 steps 15 ratio 936.08069 d 3.0 C 1.0 success True
+5 steps 7 ratio 932.07472 d 2.261513 C 0.868238 success True
+Free plaquette angles (5, 5)
+0 steps 24 ratio 1375.54914 d 2.2 C 0.6 success True
+1 steps 11 ratio 936.08069 d 3.0 C 1.0 success True
+2 steps 29 ratio 932.07472 d 2.261514 C 0.868238 success True
+3 steps 16 ratio 934.47084 d 2.833283 C 0.971817 success True
+4 steps 14 ratio 936.08069 d 3.0 C 1.0 success True
+5 steps 9 ratio 932.07472 d 2.26151 C 0.868238 success True

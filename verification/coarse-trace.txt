@@ -1,0 +1,7 @@
+Cubic interpolation: 8192 boxes, positive divided margin > 0.00011858753283978527
+Walk sums: central weights 24,48,24; shifted 4,8,6,4,2; row cost 232
+Coarse-loop error majorant through length 40: 0.0019028666064187145
+Tail allowance: 4.396266507420873e-08
+Mean cosine coefficient: 0.03885292205895636 0.0388529220589583
+Net adjacent-pair coefficient at most -0.004221581037758862
+Certified: alpha in (0.038,0.040) and pair penalty > 1/250.

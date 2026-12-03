@@ -1,0 +1,12 @@
+shape (4, 4) rank 1 hopping (1.0, 1.0) minimum sampled scaled energy ratio 0.070595120
+shape (6, 8) rank 1 hopping (1.0, 0.41) minimum sampled scaled energy ratio 0.178503773
+shape (8, 10) rank 1 hopping (1.0, 1.0) minimum sampled scaled energy ratio 0.073000087
+shape (4, 6) rank 2 hopping (0.7, 1.3) minimum sampled scaled energy ratio 0.162004716
+shape (6, 6) rank 3 hopping (1.0, 1.0) minimum sampled scaled energy ratio 0.073296389
+shape (4, 4, 4) rank 1 hopping (1.0, 0.75, 0.5) minimum sampled scaled energy ratio 0.500245874
+shape (4, 4, 4) rank 2 hopping (0.3, 0.7, 1.2) minimum sampled scaled energy ratio 0.442342129
+49 fields, 672 cut-frequency checks.
+Maximum direct reflection vs graph logdet discrepancy 4e-13.
+Tested reference gauges, twists, single-bond changes, stripes, weak noise and Haar links.
+Thermal tests use 80 positive frequencies for a partial lower bound.
+Finite diagnostics only. No numerical diagonalization enters the proof.

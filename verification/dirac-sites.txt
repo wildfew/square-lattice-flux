@@ -1,0 +1,10 @@
+Target coefficient 0.18716336025. Scaled heat at u=1/2 tends to 0.33018753069.
+Reference energy density -0.958091398683.
+q    b=pi/q     Delta/b^1.5     Delta/(1-cos b)    heat/b       mesh difference
+  8  0.3926991   0.1523233280       0.4924417       0.347572287   3.6e-06
+ 16  0.1963495   0.1652574082       0.7482931       0.336515461   1.24e-08
+ 32  0.0981748   0.1719472985       1.0984347       0.332939894   3.95e-13
+ 64  0.0490874   0.1765236660       1.5938050       0.331486970   6.66e-16
+128  0.0245437   0.1796988027       2.2941776       0.330819931   4.44e-16
+256  0.0122718   0.1819143751       3.2843355       0.330499593   7.77e-16
+Two small shifted momentum meshes. These are diagnostics, with no certified errors.

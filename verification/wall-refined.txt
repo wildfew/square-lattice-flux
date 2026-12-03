@@ -1,0 +1,3 @@
+angular grid size 16384, denominator 68719476736
+certified lower and upper bounds on one-wall tension: 1336122677568185/27584547717644288 , 1336130801353401/27584547717644288
+One-wall canonical tension is strictly between 0.04843735 and 0.04843767.

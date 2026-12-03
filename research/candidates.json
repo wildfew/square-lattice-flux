@@ -1,0 +1,458 @@
+[
+  {
+    "title": "Finite sums of squares for strict relative bounds",
+    "domain": "mathematics",
+    "status": "delivered",
+    "question": "Can a finite certificate preserve the cost of a defect at common zeros?",
+    "knownBoundary": "Energy-density hierarchies converge in relevant settings. General localization can fail.",
+    "proposedContribution": "Reflection and local first-order corrections give a rational Gram representation under the stated hypotheses. A spectral version treats a kink.",
+    "confidence": "Written proof, selected Lean identities and a sharp rotor example.",
+    "blocker": "A practical degree bound and the sharp endpoint remain open in general.",
+    "sources": [
+      {
+        "title": "Paul and Refael",
+        "url": "https://arxiv.org/abs/2605.06784",
+        "claim": "Semidefinite hierarchy for classical spins.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Miękisz",
+        "url": "https://doi.org/10.1023/A:1023264004272",
+        "claim": "Obstruction to an equivalent unfrustrated interaction.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 4,
+      "formalizability": 3,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Local theorem",
+        "research/local.md"
+      ],
+      [
+        "Spectral theorem",
+        "research/spectral.md"
+      ],
+      [
+        "Lean",
+        "lean/LocalCertificate.lean"
+      ],
+      [
+        "Rotor check",
+        "tools/check_xy.py"
+      ],
+      [
+        "Replay",
+        "verification/v12-replay.txt"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p7"
+      ]
+    ]
+  },
+  {
+    "title": "One-third filling",
+    "domain": "physics",
+    "status": "delivered",
+    "question": "Does the energy control the local defect for continuous phases of every period?",
+    "knownBoundary": "The response to a uniform change of flux was studied earlier.",
+    "proposedContribution": "Theorem 3 gives Δ₃ ≥ h₃/1000. Two constant orientations attain equality with the reference in the periodic class.",
+    "confidence": "Three Gram reconstructions, two quintic comparisons and separate long-return calculations.",
+    "blocker": "The exact ratio is open. Spectral and long-return estimates await external review.",
+    "sources": [
+      {
+        "title": "Tan and Thouless",
+        "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.46.2985",
+        "claim": "Uniform-field cusp at one third.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Hasegawa et al.",
+        "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.41.9174",
+        "claim": "Energy at fixed density with varying uniform flux.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 4,
+      "formalizability": 4,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Proof",
+        "research/third.md"
+      ],
+      [
+        "Primary check",
+        "tools/verify_third.py"
+      ],
+      [
+        "Second check",
+        "tools/audit_third.py"
+      ],
+      [
+        "Diagnostics",
+        "verification/third-sites.txt"
+      ],
+      [
+        "Lean",
+        "lean/ThirdFlux.lean"
+      ],
+      [
+        "Replay",
+        "verification/v12-replay.txt"
+      ],
+      [
+        "Additional audit",
+        "research/third-review.md"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p2"
+      ]
+    ]
+  },
+  {
+    "title": "Quarter filling on large square tori",
+    "domain": "physics",
+    "status": "delivered",
+    "question": "When does a uniform field attain the exact minimum?",
+    "knownBoundary": "Lieb posed the finite quarter-filled minimization problem.",
+    "proposedContribution": "The bulk bound leads to a classification by side length modulo four. The specified straight wall costs between 0.04843735 and 0.04843767 per unit length.",
+    "confidence": "Two reconstructions of each of the seven-step and eight-step certificates. The latter matches 2,629 coefficient classes.",
+    "blocker": "The explicit size 512 applies to the bounds and period reduction. Strict gain on the odd branch is asymptotic.",
+    "sources": [
+      {
+        "title": "Lieb’s problem",
+        "url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9802.OptFlux.html",
+        "claim": "Finite quarter-filled square lattice.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 4,
+      "formalizability": 4,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Finite proof",
+        "research/global-sos.md"
+      ],
+      [
+        "Primary check",
+        "tools/verify_global_sos.py"
+      ],
+      [
+        "Second check",
+        "tools/audit_global_sos.py"
+      ],
+      [
+        "Diagnostics",
+        "verification/global-matrices.txt"
+      ],
+      [
+        "Replay",
+        "verification/v12-replay.txt"
+      ],
+      [
+        "Straight walls",
+        "research/straight-walls.md"
+      ],
+      [
+        "Bulk ratios",
+        "research/ratios.md"
+      ],
+      [
+        "Eight-step bound",
+        "research/quarter-ratio.md"
+      ],
+      [
+        "Lean",
+        "lean/GlobalSOS.lean"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p5"
+      ]
+    ]
+  },
+  {
+    "title": "The sharp bulk ratio at quarter filling",
+    "domain": "physics",
+    "status": "partial",
+    "question": "Can the global infimum be reduced to two alternating fluxes?",
+    "knownBoundary": "The spectrum of the checkerboard modulation is known.",
+    "proposedContribution": "The flux-rigidity bound and an explicit trial give 0.0011 ≤ γ₄ < 0.003609122. The quarter-flux threshold χ exceeds 0.0037414437. A mean shift lowers the quotient, and the first correction under a small angular cap is sharp.",
+    "confidence": "Checks of fourteen blocks, all momenta, mixed derivatives and the trial polynomial. Analytic estimates require external review.",
+    "blocker": "The exact value, reduction to two parameters and exclusion of dilute finite-amplitude defects remain open.",
+    "sources": [
+      {
+        "title": "Chang and Yang",
+        "url": "https://arxiv.org/abs/cond-mat/0308338",
+        "claim": "Spectrum in a uniform plus checkerboard field.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 3,
+      "formalizability": 4,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Theorems 11 and 12",
+        "research/quarter-ratio.md"
+      ],
+      [
+        "Lower bound",
+        "tools/verify_quarter_eight.py"
+      ],
+      [
+        "Second check",
+        "tools/audit_quarter_eight.py"
+      ],
+      [
+        "All wave vectors",
+        "tools/verify_sharp_response.py"
+      ],
+      [
+        "Mixed derivatives",
+        "tools/verify_quarter_mixed.py"
+      ],
+      [
+        "Upper test",
+        "tools/verify_detuned.py"
+      ],
+      [
+        "Diagnostics",
+        "tools/check_quarter_detuning.py"
+      ],
+      [
+        "Replay",
+        "verification/v12-replay.txt"
+      ],
+      [
+        "Lean",
+        "lean/QuarterRatio.lean"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p1"
+      ]
+    ]
+  },
+  {
+    "title": "From bulk bounds to finite minima",
+    "domain": "physics",
+    "status": "delivered",
+    "question": "How do winding paths change the exact optimizer?",
+    "knownBoundary": "The uniform-field problem and its finite boundary phases are distinct.",
+    "proposedContribution": "On sufficiently large compatible rectangles of bounded aspect ratio at one third, uniformity is optimal precisely when both sides are divisible by three. The leading gain is explicit.",
+    "confidence": "The curvature is bounded below by 9/4000. The relative error is O(1/k). Twelve fixed-twist comparisons used 76 decimal digits.",
+    "blocker": "The one-third result has no explicit starting size.",
+    "sources": [
+      {
+        "title": "Lieb’s problem",
+        "url": "https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9802.OptFlux.html",
+        "claim": "Quarter-filled problem on a finite torus.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Tan and Thouless",
+        "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.46.2985",
+        "claim": "Uniform response at one third.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 4,
+      "formalizability": 3,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Proof",
+        "research/transfer.md"
+      ],
+      [
+        "Currents",
+        "tools/check_third_current.py"
+      ],
+      [
+        "Twists",
+        "tools/check_twist_locking.py"
+      ],
+      [
+        "Replay",
+        "verification/v12-replay.txt"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p6"
+      ]
+    ]
+  },
+  {
+    "title": "Gapless half filling",
+    "domain": "physics",
+    "status": "delivered",
+    "question": "Is there a positive cost for continuous flux errors on every even-by-even torus of sides at least four?",
+    "knownBoundary": "Qualitative flux optimality and discrete defect estimates have precedents.",
+    "proposedContribution": "Theorem 8 gives Δ₂ ≥ c₀〈1 + cos Φ〉 with c₀ > 1/400 and determines the cycle products. Theorem 9 extends the comparison to matrix links, anisotropy and positive temperature.",
+    "confidence": "Analytic proof, exact arithmetic, thirteen Lean checks, 49 matrix fields and 672 cut-frequency checks.",
+    "blocker": "The sharp constant is open. General odd side lengths and interactions lie outside the theorem.",
+    "sources": [
+      {
+        "title": "Lieb",
+        "url": "https://arxiv.org/abs/cond-mat/9410025",
+        "claim": "Qualitative optimality at half filling.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Goller and Porta",
+        "url": "https://doi.org/10.1007/s10955-026-03617-y",
+        "claim": "Defect cost in a discrete gauge model.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Macris and Nachtergaele",
+        "url": "https://arxiv.org/abs/cond-mat/9604043",
+        "claim": "Reflection positivity and canonical circuits.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 5,
+      "tractability": 4,
+      "formalizability": 4,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Proof",
+        "research/half.md"
+      ],
+      [
+        "Exact arithmetic",
+        "tools/verify_half.py"
+      ],
+      [
+        "Lean",
+        "lean/HalfFlux.lean"
+      ],
+      [
+        "Dense matrices",
+        "tools/check_half.py"
+      ],
+      [
+        "Diagnostics",
+        "verification/half-sites.txt"
+      ],
+      [
+        "Replay",
+        "verification/half-replay.txt"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p2"
+      ]
+    ]
+  },
+  {
+    "title": "The 3/2 obstruction",
+    "domain": "physics",
+    "status": "delivered",
+    "question": "Can a two-sided local approximation retain the cost of small defects at half filling?",
+    "knownBoundary": "The uniform 3/2 power law was known.",
+    "proposedContribution": "The lattice heat trace gives the normalized leading term. The cusp excludes two-sided relative Laurent approximation. Reflection yields a one-sided proof after retaining the high frequencies.",
+    "confidence": "Analytic limit and domination arguments, walk identities, formal Laurent moments and six Bloch samples.",
+    "blocker": "External review of the heat-trace estimates remains necessary. Recovery of the best ratio by frequency cutoffs is unresolved.",
+    "sources": [
+      {
+        "title": "Tan and Thouless",
+        "url": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.46.2985",
+        "claim": "The 3/2 response exponent.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      },
+      {
+        "title": "Bellissard et al.",
+        "url": "https://arxiv.org/abs/alg-geom/9708015",
+        "claim": "Signed areas of closed walks.",
+        "kind": "paper",
+        "checkedAt": "2026-12-03",
+        "license": "External source. Linked only."
+      }
+    ],
+    "scores": {
+      "significance": 4,
+      "tractability": 4,
+      "formalizability": 3,
+      "noveltyEvidence": 3
+    },
+    "local": [
+      [
+        "Heat trace",
+        "research/dirac.md"
+      ],
+      [
+        "Walks",
+        "tools/verify_dirac.py"
+      ],
+      [
+        "Magnetic cells",
+        "tools/check_dirac.py"
+      ],
+      [
+        "Samples",
+        "verification/dirac-sites.txt"
+      ],
+      [
+        "Figure",
+        "figures/dirac-response.png"
+      ],
+      [
+        "Replay",
+        "verification/half-replay.txt"
+      ],
+      [
+        "Open question",
+        "OPEN_PROBLEMS.md#p3"
+      ]
+    ]
+  }
+]

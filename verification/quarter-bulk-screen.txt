@@ -1,0 +1,27 @@
+Uniform rational-flux phase mixtures, q <= 19, 18x18 twists
+Sampled supporting interval [-1.798240415, -1.718995605]
+Endpoints touched by (p,q,density) = (4, 17, 0.23529411764705882), (5, 19, 0.2631578947368421)
+Smallest non-reference quarter-filled excess 0.010471363 at (4, 17)
+Equal-width domains of opposite quarter flux at 32x32 twists
+width  energy cost/site   width times cost
+    1  0.035196055       0.035196055
+    2  0.024279801       0.048559602
+    3  0.016116213       0.048348640
+    4  0.011677892       0.046711568
+    5  0.009666239       0.048331195
+    6  0.008076256       0.048457537
+    7  0.006920763       0.048445341
+    8  0.006052960       0.048423677
+   10  0.004844559       0.048445586
+   12  0.004037108       0.048445298
+   15  0.003229700       0.048445504
+   18  0.002691417       0.048445504
+   20  0.002422275       0.048445504
+40x40 magnetic k grid, 16x17 nonzero probe momenta
+Minimum plaquette curvature 0.0074828876 at (16pi/16,16pi/16)
+Kyy(0,0) = -4.848e-11, Kyy(pi,0) = 0.2101555607
+Kyy(.03,0)/.03^2 = 0.144010280
+56x56 magnetic k grid, 16x17 nonzero probe momenta
+Minimum plaquette curvature 0.0074828876 at (16pi/16,16pi/16)
+Kyy(0,0) = -4.718e-15, Kyy(pi,0) = 0.2101555607
+Kyy(.03,0)/.03^2 = 0.144010334

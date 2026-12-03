@@ -1,0 +1,10 @@
+Command: python tools/verify_global_moments.py
+Exit code: 0
+Uniform reference |e| >= 43668107/64000000 > 0.68231
+Unrestricted |e| upper bound: 0.6919601600508793 < 0.692; Bernstein depths (6, 6)
+Correlated-flux envelope: 8400441/12500000 + 3108423/100000000 C + -55093/5000000 D
+Wall envelope constants A, -B, H (rational): 11181005682841/16384000000000 -7300727149/327680000000 1706160856289/409600000000
+Decimal diagnostics: 0.6824344288843384 -0.022280051113891603 4.165431778049316 ; Bernstein depth 6
+A - .006 B < 0.682314171875 verified by exact comparison.
+Real-flux envelope (intercept, angular slope): 17825381496617/26214400000000 1380713753567261/104857600000000
+Decimal diagnostics: 0.6799843405386734 13.167512450859652 ; Bernstein depth 5

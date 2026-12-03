@@ -1,0 +1,10 @@
+flat h, M, J, slack: 2.0 848.0 8064.0 -0.0
+uniform h, M, J, slack: 0.0 0.0 0.0 -0.0
+charge-1 h, M, J, slack: 0.0001728 0.0293376 0.0564913 0.6196525
+charge+1 h, M, J, slack: 0.0001728 0.0287211 0.0541272 0.621637
+signed2 h, M, J, slack: 0.0118343 1.5147929 2.4615385 43.3609467
+signed26 h, M, J, slack: 0.1508876 19.6923077 39.9526627 544.2840237
+signed338 h, M, J, slack: 0.9881657 141.443787 610.7455621 3214.4852071
+rough h, M, J, slack: 0.9799745 137.3760245 604.779849 3183.0580043
+checker h, M, J, slack: 0.0 8.7126833 0.0 -0.0
+Checked 33 site matrices of side 26 with independent twists. Maximum residual discrepancy below 1e-7.

@@ -1,0 +1,17 @@
+Lean 4.36.0
+Command: lean lean/TenStep.lean
+Exit code: 0
+
+'TenStep.tree_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.five_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.diagonal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.knight_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.mixed_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.rectangle_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.four_supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TenStep.odd_terms' does not depend on any axioms
+'TenStep.even_terms' does not depend on any axioms
+'TenStep.left_cut' does not depend on any axioms
+'TenStep.right_cut' does not depend on any axioms
+'TenStep.ratio_break' does not depend on any axioms
+'TenStep.small_cosine' does not depend on any axioms

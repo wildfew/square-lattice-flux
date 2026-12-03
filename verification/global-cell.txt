@@ -1,0 +1,18 @@
+separator thresholds: 9/5
+momentum mesh 64 x 64, angle partition 24 per pi/4
+ordered amplitude boxes: 1601 band-separated; 12799 grand-potential bound
+upper bound on grand reward in remaining boxes: 13743058039297/5050881540096 = 2.7209226608
+lower bound on uniform occupied reward per cell: 28229392836176335/10344205394116608 = 2.7290054442
+strict margin greater than 8082/1000000 per cell
+separator thresholds: 17/10, 19/10
+momentum mesh 64 x 64, angle partition 24 per pi/4
+ordered amplitude boxes: 1050 band-separated; 13350 grand-potential bound
+upper bound on grand reward in remaining boxes: 1719742893539/631360192512 = 2.7238696927
+lower bound on uniform occupied reward per cell: 28229392836176335/10344205394116608 = 2.7290054442
+strict margin greater than 5135/1000000 per cell
+separator thresholds: 8779399/5000000, 43897/25000
+momentum mesh 64 x 64, angle partition 24 per pi/4
+ordered amplitude boxes: 1603 band-separated; 12797 grand-potential bound
+upper bound on grand reward in remaining boxes: 6874673808509/2525440770048 = 2.7221679043
+lower bound on uniform occupied reward per cell: 28229392836176335/10344205394116608 = 2.7290054442
+strict margin greater than 6837/1000000 per cell

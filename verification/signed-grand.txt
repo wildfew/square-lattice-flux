@@ -1,0 +1,10 @@
+Tangent quadratic minimum exceeds 1/20000 throughout both intervals.
+Residual trace weights (constant, pair, square): 144 -160 16.
+Continuous residual: all ten winding classes matched.
+Flat-field majorant excess at 8779399/5000000 in 0.06189128334234644 0.061891283342348384
+Mixed curvature cost 0.009793432472204622 triple coefficient 0.013253250572376564
+a 8779399/5000000 loop cost 0.00026034720547373386 diagonal -0.0010685836748408899 edge 0.00012032541310696808 net upper bound -0.0036178071134753144
+Flat-field majorant excess at 43897/25000 in 0.06189133641182246 0.061891336411824406
+Mixed curvature cost 0.009793425164072772 triple coefficient 0.013253249248313911
+a 43897/25000 loop cost 0.00026034720547373386 diagonal -0.0010685830449422731 edge 0.00012032533035305234 net upper bound -0.0036177939820024895
+Smoothed grand potential penalty exceeds 0.0035 per interface edge before winding.

@@ -1,0 +1,12 @@
+Angular frequencies: 7025 common denominator: 3276800
+Two-step variation cost in millionths: 13143828770643/160
+Both centers: zero value and gradient, Hessian > 750, radius 7/200 in Euclidean norm.
+N 32 side 32 unresolved nodes 1616 remaining radius in steps 7
+N 64 side 29 unresolved nodes 673 remaining radius in steps 6
+N 128 side 25 unresolved nodes 653 remaining radius in steps 5
+N 256 side 21 unresolved nodes 673 remaining radius in steps 5
+N 512 side 21 unresolved nodes 677 remaining radius in steps 5
+N 1024 side 21 unresolved nodes 677 remaining radius in steps 5
+N 2048 side 21 unresolved nodes 725 remaining radius in steps 6
+N 4096 side 25 unresolved nodes 1069 remaining radius in steps 6
+Certified margin 500 (G+h) in millionths for all four-angle patterns.

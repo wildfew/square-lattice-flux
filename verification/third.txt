@@ -1,0 +1,31 @@
+a 130170167/100000000 active False degrees 10 28 boxes and depth (3, 2)
+a 130170167/100000000 active False degrees 10 28 boxes and depth (3, 2)
+a 130170167/100000000 active True degrees 12 41 boxes and depth (8, 4)
+a 130170167/100000000 active True degrees 12 41 boxes and depth (8, 4)
+a 16271271/12500000 active False degrees 10 28 boxes and depth (3, 2)
+a 16271271/12500000 active False degrees 10 28 boxes and depth (3, 2)
+a 16271271/12500000 active True degrees 12 41 boxes and depth (8, 4)
+a 16271271/12500000 active True degrees 12 41 boxes and depth (8, 4)
+Cyclic length, returns, squared area sum: 4 8 8
+Cyclic length, returns, squared area sum: 6 24 96
+Cyclic length, returns, squared area sum: 8 216 1536
+Cyclic length, returns, squared area sum: 10 1520 18240
+Cyclic length, returns, squared area sum: 12 12080 214824
+Cyclic length, returns, squared area sum: 14 94808 2376864
+Slope endpoint 130170167/100000000 sign - budgets in millionths: S 230 C 128 B 772 C0 54 B0 378
+Slope endpoint 16271271/12500000 sign + budgets in millionths: S 230 C 128 B 772 C0 54 B0 378
+edge certificate
+  block 24 minimum integer Schur pivot 53638572
+  matching Laurent classes 58 common denominator 40000000000
+short certificate
+  block 47 minimum integer Schur pivot 541521587530
+  block 46 minimum integer Schur pivot 803319477419
+  block 37 minimum integer Schur pivot 587263955543
+  block 28 minimum integer Schur pivot 728811724149
+  block 28 minimum integer Schur pivot 767975245446
+  block 18 minimum integer Schur pivot 901382901761
+  block 19 minimum integer Schur pivot 712246152709
+  block 13 minimum integer Schur pivot 697886924289
+  block 4 minimum integer Schur pivot 522111128218
+  matching Laurent classes 110 common denominator 1024000000000
+One-third filling: all-period margin at least h/1000.

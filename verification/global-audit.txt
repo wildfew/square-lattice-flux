@@ -1,0 +1,4 @@
+Verified nine integer factorizations with positive diagonally dominant remainders.
+Opposite axial gauge: 468 orbit coefficients agree by open-column multiplication.
+Total of unscaled Gram coefficients at zero flux: 2769113600000
+Independent exact audit passed.

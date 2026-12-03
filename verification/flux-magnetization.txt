@@ -1,0 +1,3 @@
+mu -12/5 truncated slope 0.10251489929571546 enclosure 0.08672205261602796 0.11830774597540296
+mu -13/10 truncated slope -0.0725555381053694 enclosure -0.0883483847850569 -0.056762691425681897
+Opposite strict signs certify a chemical potential in the common gap with zero bulk magnetic derivative.

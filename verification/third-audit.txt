@@ -1,0 +1,4 @@
+H^5 at (3,0): 13 straight terms plus 12 individual side intervals.
+Edge: all oriented frequencies match after explicit averaging over 8 actions.
+Short: 110 orbits reconstructed by open columns in the opposite axial gauge.
+All 10 integer matrices pass the triangular-factor positivity test.

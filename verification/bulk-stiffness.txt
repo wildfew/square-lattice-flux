@@ -1,0 +1,8 @@
+exact-rational checks; order 32 angle intervals per axis 64
+minimum on rounded cosine grid 0.0074828876019
+interpolation cost 5.83545196426e-05
+kernel rounding cost 4.16373270952e-11
+spectral tail allowance 0.00075696630465
+coefficient rounding allowance 8.50019161781e-36
+final lower bound 0.00666756673538
+Certified: transverse bulk energy Hessian per squared plaquette variation > 1/200.

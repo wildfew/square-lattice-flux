@@ -1,0 +1,10 @@
+flat paired error 1.97e-09, finite grand excess +1.98255381e-02, d 3.0000000, Gram slack 0.00054084, cubic slack +0.001572589
+uniform paired error 1.67e-25, finite grand excess +8.32667268e-17, d 0.0000000, Gram slack -0.00000000, cubic slack +5.551115e-17
+charge-1 paired error 2.03e-14, finite grand excess +6.23181422e-06, d 0.0002592, Gram slack 0.00000382, cubic slack +7.557568e-07
+charge+1 paired error 7.57e-14, finite grand excess +6.21425139e-06, d 0.0002592, Gram slack 0.00000384, cubic slack +7.723031e-07
+signed2 paired error 7.11e-14, finite grand excess +8.04871060e-04, d 0.0118343, Gram slack 0.00027976, cubic slack +3.198535e-05
+signed26 paired error 2.84e-13, finite grand excess +8.97926477e-03, d 0.1508876, Gram slack 0.00346841, cubic slack +0.000388637
+signed338 paired error 7.28e-12, finite grand excess +3.53564467e-02, d 1.0029586, Gram slack 0.01891061, cubic slack +0.001754418
+rough paired error 3.64e-12, finite grand excess +3.41400738e-02, d 1.4983867, Gram slack 0.01780303, cubic slack +0.001783162
+checker paired error 4.86e-12, finite grand excess +2.26012493e-03, d 0.5445427, Gram slack 0.00007019, cubic slack -8.356099e-13
+Finite values include twist errors. This diagnostic does not prove the inequalities.

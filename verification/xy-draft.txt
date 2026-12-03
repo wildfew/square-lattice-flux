@@ -1,0 +1,18 @@
+Lean 4.36.0
+Command: ../tmp/lean-4.36.0-windows/bin/lean.exe LocalCertificate.lean
+Exit code: 0
+'LocalCertificate.absorb_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.easy_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.easy_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.on_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.sharp_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.ordered_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCertificate.sparse_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Command: D:/vnpy/python.exe -S -B check_xy.py
+Exit code: 0
+64 two-dimensional rational rotor arrays passed.
+2046 cyclic sign words checked for the critical equality condition.
+Sparse wall witnesses passed at widths 2, 3, 8, 53, 300.
+4 x 4 strong-coupling equality witness passed.

@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Command: lean lean/QuarterGap.lean
+Exit code: 0
+'QuarterGap.separator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterGap.separator_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterGap.discriminant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterGap.curvature_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterGap.two_mode_separator' depends on axioms: [propext, Classical.choice, Quot.sound]

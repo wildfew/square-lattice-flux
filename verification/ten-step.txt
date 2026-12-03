@@ -1,0 +1,32 @@
+Four residual supports at zero flux: [64, 256, 384, 144]
+Ten-step winding classes: 25 even and odd zero-flux values: 4032 4032
+Exact Laurent identities matched for all four supports and J.
+Slope 0
+a 8779399/5000000 active branch False degrees 27 4 positive boxes 1 depth 0
+a 8779399/5000000 active branch True degrees 29 6 positive boxes 10 depth 5
+a 43897/25000 active branch False degrees 27 4 positive boxes 1 depth 0
+a 43897/25000 active branch True degrees 29 6 positive boxes 10 depth 5
+Verified both branches throughout the full spectral and chemical-potential intervals.
+Return, axial, diagonal: 7005/128 299/32 207/64 caps: (55, 65, 70, 77)
+Slope 17
+a 8779399/5000000 active branch False degrees 19 6 positive boxes 1 depth 0
+a 8779399/5000000 active branch True degrees 21 8 positive boxes 14 depth 7
+a 43897/25000 active branch False degrees 19 6 positive boxes 1 depth 0
+a 43897/25000 active branch True degrees 21 8 positive boxes 14 depth 7
+Verified both branches throughout the full spectral and chemical-potential intervals.
+Return, axial, diagonal: -903/40 147/20 517/80 caps: (-1, -1, -1, -1)
+Slope 30
+a 8779399/5000000 active branch False degrees 19 6 positive boxes 1 depth 0
+a 8779399/5000000 active branch True degrees 21 8 positive boxes 14 depth 7
+a 43897/25000 active branch False degrees 19 6 positive boxes 1 depth 0
+a 43897/25000 active branch True degrees 21 8 positive boxes 14 depth 7
+Verified both branches throughout the full spectral and chemical-potential intervals.
+Return, axial, diagonal: -631/10 263/40 139/20 caps: (-43, -43, -43, -43)
+Slope 43
+a 8779399/5000000 active branch False degrees 19 6 positive boxes 5 depth 4
+a 8779399/5000000 active branch True degrees 21 8 positive boxes 10 depth 7
+a 43897/25000 active branch False degrees 19 6 positive boxes 5 depth 4
+a 43897/25000 active branch True degrees 21 8 positive boxes 10 depth 7
+Verified both branches throughout the full spectral and chemical-potential intervals.
+Return, axial, diagonal: -1731/20 3/5 73/8 caps: (-76, -76, -76, -76)
+Margins checked: 209 h, 2071 h, 53 G, gamma >= -8610/10^6.

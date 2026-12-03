@@ -1,0 +1,4 @@
+Lean 4.36.0, Windows x86_64
+Command: lean -s 65536 lean/NinthFlux.lean
+Exit code: 0
+'NinthFlux.opposite_harmonic_signs' depends on axioms: [propext]

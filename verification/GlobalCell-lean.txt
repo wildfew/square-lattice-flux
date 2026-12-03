@@ -1,0 +1,10 @@
+Lean 4.36.0
+Command: lean lean/GlobalCell.lean
+Exit code: 0
+
+'GlobalCell.metric_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalCell.metric_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalCell.metric_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalCell.margin' does not depend on any axioms
+'GlobalCell.secondMargin' does not depend on any axioms
+'GlobalCell.penalty_square' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+The project owner has not selected a redistribution license for this draft and its code. Cited articles and external repositories retain their own licenses. No third-party manuscript or third-party code is bundled.

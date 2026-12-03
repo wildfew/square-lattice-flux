@@ -1,0 +1,4 @@
+Absolute area sums (first and second moments): {4: (8, 8), 6: (192, 240), 8: (3728, 5856), 10: (67200, 129120)}
+a 8779399/5000000 loop loss 0.0027558703614849675 net gain >= 0.016151870738041103
+a 43897/25000 loop loss 0.0027558685095507977 net gain >= 0.01615186210662775
+Scalar envelopes: 8192 outward boxes, quadratic tangent margin > 3.0140550130916444e-05 affine Bernstein depth 5

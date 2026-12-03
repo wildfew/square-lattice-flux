@@ -1,0 +1,4 @@
+L   total gain two modes   best tested all bonds   trial gradient   best gradient
+ 6   8.341299470e-03   9.653798170e-03   1.394e-03   7.080e-09
+10   8.854239240e-05   8.895699403e-05   1.575e-05   4.088e-09
+14   9.018530704e-07   9.021846665e-07   3.183e-07   8.908e-09

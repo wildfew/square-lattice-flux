@@ -1,0 +1,22 @@
+Lean 4.36.0
+Command: lean lean/GlobalSOS.lean
+Exit code: 0
+
+'GlobalSOS.hermite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.residual_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.shifted_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.outer_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.strip_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.gram_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.open_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GlobalSOS.cos_budget' does not depend on any axioms
+'GlobalSOS.strip_budget' does not depend on any axioms
+'GlobalSOS.normalization' does not depend on any axioms
+'GlobalSOS.winding_budget' does not depend on any axioms
+'GlobalSOS.transfer_budget' does not depend on any axioms
+'GlobalSOS.current_tail' does not depend on any axioms
+'GlobalSOS.checker_tail' does not depend on any axioms
+'GlobalSOS.total_gain' does not depend on any axioms
+'GlobalSOS.coefficient' does not depend on any axioms

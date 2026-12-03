@@ -1,0 +1,19 @@
+a 8779399/5000000 active branch False degrees 19 10 positive boxes 1 depth 0
+a 8779399/5000000 active branch True degrees 21 12 positive boxes 13 depth 5
+a 43897/25000 active branch False degrees 19 10 positive boxes 1 depth 0
+a 43897/25000 active branch True degrees 21 12 positive boxes 13 depth 5
+Verified both branches throughout the full spectral and chemical-potential intervals.
+Slope endpoint 8779399/5000000 alpha sign - edge >= 120, gain >= 18900, strip <= 57, mixed <= 1266
+Slope endpoint 43897/25000 alpha sign + edge >= 120, gain >= 18900, strip <= 57, mixed <= 1266
+Positive Gram block 118 minimum integer pivot 764772275
+Positive Gram block 103 minimum integer pivot 997928731
+Positive Gram block 79 minimum integer pivot 1188436026
+Positive Gram block 63 minimum integer pivot 506851218
+Positive Gram block 55 minimum integer pivot 521029857
+Positive Gram block 33 minimum integer pivot 325898032
+Positive Gram block 29 minimum integer pivot 387167288
+Positive Gram block 19 minimum integer pivot 313747697
+Positive Gram block 5 minimum integer pivot 142033067
+All 468 Laurent orbit coefficients matched exactly. Denominator 5120000000
+All-period margin: 500 millionths times (G+h).
+Finite-size and current budgets checked from L=512.
