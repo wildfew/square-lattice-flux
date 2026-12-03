@@ -2,6 +2,8 @@
 
 **[Read the paper (PDF)](PAPER.pdf) · [Download the paper (PDF)](https://github.com/wildfew/square-lattice-flux/releases/download/v1.0/PAPER.pdf)**
 
+[Cite on Zenodo](https://doi.org/10.5281/zenodo.24787504)
+
 ## Lieb’s quarter-filling question
 
 [Lieb asked](https://web.math.princeton.edu/~aizenman/OpenProblems_MathPhys/9802.OptFlux.html) whether uniform $\pi/2$ flux minimizes the quarter-filled ground-state energy on a periodic square lattice. We prove bulk optimality of the uniform $\pm\pi/2$ fields, with a positive energy cost per unit flux defect for every period. On finite square tori, every minimizer is uniform when $4\mid L$ and $L\ge512$. For all sufficiently large $L=4k+2$, a nonuniform modulation beats the best uniform field by an exponentially small amount. This gives counterexamples to uniform optimality on arbitrarily large finite square tori. [Bulk bound](PAPER.md#theorem-4) · [Finite-size theorem](PAPER.md#theorem-7)
