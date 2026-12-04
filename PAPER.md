@@ -7,32 +7,38 @@
 
 ### Abstract
 
-Lieb's 1998 quarter-filling problem asks whether uniform $\pi/2$ flux minimizes the free-fermion energy on a periodic square lattice. For unit-modulus nearest-neighbor hopping, we prove bulk optimality of the uniform $\pm\pi/2$ fields with an explicit positive lower bound on the energy cost per unit flux defect, uniform in the period. On a square torus of side $L\ge512$ divisible by four, every minimizer has uniform flux. For all sufficiently large $L=4k+2$, a nonuniform modulation lowers the energy below the best uniform field by an exponentially small amount. Explicit sums of squares give the bulk bounds at quarter and one-third filling. We prove existence of finite certificates for strict relative bounds on reflection-invariant local energies with finitely many constant wells. The spectral extension applies when the defect controls the mass near the Fermi level. At half filling, the $|b|^{3/2}$ energy cusp under a uniform shift $b$ from $\pi$ flux excludes a two-sided local Laurent approximation with error proportional to the defect. Determinant reflection gives a quantitative lower bound in this gapless case.
+For free fermions at quarter filling on the square lattice with unit-modulus nearest-neighbor hopping, uniform $\pm\pi/2$ flux minimizes the bulk energy. We prove that the energy excess per site is at least $0.0011$ times a flux defect density, for periodic fields of any period. On a square torus, the answer to Lieb's optimal-flux problem depends on the side length $L$ modulo four. Every minimizer has uniform quarter flux if $4\mid L$ and $L\ge512$. For all sufficiently large $L=4k+2$, a nonuniform modulation beats the uniform field even at its best boundary twists. The total energy gain is asymptotic to $C(5-\sqrt{24})^{L/2}$, with $C\simeq4.23$. The proof uses a sum-of-squares bound to confine the finite minimizers near uniform flux, then evaluates the contribution of paths that wind around the torus.
 
 **Keywords**  Flux phase, π-flux state, Lieb's optimal flux problem, Harper equation, Hofstadter spectrum, sum-of-squares certificates, reflection positivity, determinant reflection, lattice gauge fields.
 
-## 1. Why a relative bound matters
+<a id="1-why-a-relative-bound-matters" name="1-why-a-relative-bound-matters"></a>
 
-Lieb [[1]](#ref-1) asked whether a flux of $\pi/2$ through each square minimizes the sum of the lowest quarter of the eigenvalues on a large periodic square lattice. The hopping phases are free, and their moduli are one. On a torus the plaquette fluxes and the two cycle phases determine the field up to gauge. We optimize the cycle phases in both the uniform and unrestricted comparisons.
+## 1. Quarter flux on the plane and on the torus
 
-Every minimizer on a square of side $L\ge512$ divisible by four has uniform flux. For $L=4k+2\ge512$, Theorem 7 bounds the total gain over the best uniform field by $540000(5-\sqrt{24})^{L/2}$. A positive leading coefficient as $L\to\infty$ along $4k+2$ gives strict energy lowering for all sufficiently large squares in that residue class. The proof starts from a bulk defect bound of the form in Theorem 4, which controls deviations from $\pm\pi/2$ and changes of orientation between adjacent squares. This confines the finite minimizers to a neighborhood of the uniform fields, where winding paths determine the finite-size correction.
+Lieb [[1]](#ref-1) asked which hopping phases minimize the sum of the lowest quarter of the eigenvalues on a large periodic square. Each nearest-neighbor hopping has modulus one, and the proposed optimum has flux $\pi/2$ through every plaquette. The condition that $L^2/4$ be an integer allows every even side length $L$. A field on the torus is specified up to gauge by its plaquette fluxes and two cycle phases, or twists. We let both twists vary when minimizing over all fields and when finding the best uniform field.
 
-Consider a wall of fixed thickness crossing a periodic cell of side $M$. Its defect density is of order $M^{-1}$. An error bound on the energy per site that is independent of this density can exceed the wall cost. For a local defect $d$ with spatial mean $\langle d\rangle$, the relevant constant is
+Theorem 7 gives counterexamples on arbitrarily large squares. Along $L=4k+2$, the gain over the best uniform quarter-flux field is strictly positive for large $k$ and decays exponentially in $L$. When $4\mid L$ and $L\ge512$, every minimizer has uniform flux of one of the two signs. To see why the two sizes behave differently, we study the translations that preserve the twists of a uniform field.
+
+To use translation averaging, we first have to locate the minimizers. The bulk inequality in Theorem 4 supplies this step. It charges a face for detuning from $\pm\pi/2$ and a neighboring pair for changing orientation. Consider a wall of fixed thickness crossing a periodic cell of side $M$. Its defect density is of order $M^{-1}$, so an error bound independent of the density can exceed the energy of the wall per site. We measure the bulk cost by the ratio
 $$
  \gamma=\inf_{\langle d\rangle>0}
  \frac{\text{energy density above the reference}}{\langle d\rangle}.
 $$
-The infimum ranges over periodic fields of all periods. A positive $\gamma$ controls the cost even for arbitrarily dilute defects. We write $\gamma_q=\inf_{d_q>0}\Delta_q/d_q$ at filling $1/q$, where $\Delta_q$ is the excess grand potential per site at the chemical potential specified in §3. A lower bound for $\Delta_q$ also bounds the energy excess at fixed filling.
+Here $d$ is a local defect and the infimum runs over all periods. At filling $1/q$ we use $\gamma_q=\inf_{d_q>0}\Delta_q/d_q$, with $\Delta_q$ the excess grand potential per site at the chemical potential specified in §3. The variational principle carries a bound on $\Delta_q$ over to the energy at fixed filling. On a large torus, trace terms that can wind around the boundary are small enough that any field competing with the uniform one must have very small defect. Strict convexity near the uniform field then makes translation averaging possible.
 
-Reflection positivity settles the qualitative half-filled problem [[2]](#ref-2), [[3]](#ref-3). Goller and Porta give a quantitative bound in terms of the number of zero-flux plaquettes in a $\mathbb Z_2$ gauge field [[4]](#ref-4). For continuous link phases the defect $1+\cos\Phi$ vanishes quadratically as $\Phi$ approaches $\pi$, so the comparison in Theorem 8 must retain a lower bound on that scale.
+At half filling, reflection positivity gives the $\pi$-flux minimum [[2]](#ref-2), [[3]](#ref-3). Goller and Porta obtain a cost per zero-flux plaquette for $\mathbb Z_2$ gauge fields [[4]](#ref-4). For continuous phases, the defect $1+\cos\Phi$ vanishes quadratically at $\pi$. Theorem 8 uses determinant reflection to bound the energy excess on that scale.
 
-Away from half filling, uniform-field calculations and perturbation theory identify candidate reference fluxes [[5]](#ref-5), [[6]](#ref-6). Bulk optimality at one-third and quarter filling requires a comparison with spatially varying fields of unrestricted period, including defects of finite amplitude. A magnetic field energy changes the functional being minimized [[7]](#ref-7), while a discrete gauge field restricts the admissible phases [[8]](#ref-8). Here the phases vary on the circle and the occupied fermion levels determine the energy.
+Uniform-field calculations and perturbation theory identify candidate fluxes away from half filling [[5]](#ref-5), [[6]](#ref-6). Modulated fluxes have also been studied with a magnetic field energy [[7]](#ref-7) and with discrete gauge fields [[8]](#ref-8). Here the energy is the sum of the occupied fermion levels, and the bounds at one-third and quarter filling compare the uniform field with spatially varying phases of any period.
 
-In classical lattice systems, redistributing local energies can expose positive local terms [[9]](#ref-9). Miękisz exhibited ground-state measures of lattice gases with no unfrustrated finite-range realization as unique ground-state measures [[10]](#ref-10). Semidefinite hierarchies approximate classical ground-state energy densities [[11]](#ref-11). To retain a lower bound near dilute defects, we control the error relative to the defect. Theorems 1 and 2 give finite certificates for strict relative bounds, a counterpart to finite convergence results in polynomial optimization [[12]](#ref-12). The proof combines Taylor corrections at the reference fields with factorization of a strictly positive Laurent matrix [[13]](#ref-13). The positive bounds at one-third and quarter filling come from the explicit spectral estimates and Gram matrices in §4.
+In classical lattice models, regrouping local terms can give a positive decomposition [[9]](#ref-9). Miękisz gives lattice-gas examples whose ground-state measures have no unfrustrated finite-range realization as unique ground-state measures [[10]](#ref-10). Semidefinite hierarchies give successive approximations to the ground-state energy density [[11]](#ref-11).
 
-At quarter filling the sharp quadratic cost is attained at the checkerboard wave vector. A mean flux shift of order the squared modulation amplitude lowers the grand-potential ratio below that quadratic value (§6). At half filling a uniform shift creates a $|b|^{3/2}$ cusp, which prevents a two-sided local approximation with an error of order the defect. The determinant comparison provides a lower bound by retaining the high frequencies.
+For a defect bound, we leave a strict margin below the optimal ratio to absorb an error proportional to the defect. Theorems 1 and 2 give finite certificates under this condition, in the spirit of finite convergence in polynomial optimization [[12]](#ref-12). The proof combines Taylor corrections at the constant fields with factorization of a positive Laurent matrix [[13]](#ref-13). Section 4 builds the spectral estimates and Gram matrices for the two fillings with an open first gap.
 
-### Results at a glance
+The same defect ratio also measures the cost of a small perturbation. At quarter filling the quadratic minimum occurs at the checkerboard wave vector. A mean flux shift of order the squared modulation amplitude lowers the ratio further. At half filling the bands meet at Dirac points. A uniform flux shift $b$ produces a $|b|^{3/2}$ cusp, which explains why the local approximation used at the gapped fillings breaks down (§6).
+
+<a id="results-at-a-glance" name="results-at-a-glance"></a>
+
+### Defect densities and bounds
 
 Write $z_f=e^{i\Phi_f}$ for the flux through face $f$. The brackets denote spatial means, with equal weights for the two axes in the mean over unordered adjacent faces $f\sim g$.
 
@@ -45,7 +51,7 @@ $$
 \end{aligned}
 $$
 
-| Filling | Reference flux | Lower bound or leading term | Scope | Status |
+| Filling | Reference flux | Lower bound or leading term | Scope | Ratio or response |
 |---|---|---|---|---|
 | $1/2$ · [Thm. 8](#theorem-8) | $\pi$ | $c_0d_2$, $c_0>1/400$ | Plane, all periods, and tori with both sides even and $\ge4$ | $0.00260347<\gamma_2<0.096$ |
 | $1/3$ · [Thm. 3](#theorem-3) | $\pm2\pi/3$ | $0.001\,d_3$ | Plane, all periods | $0.001\le\gamma_3<0.010$ |
@@ -53,9 +59,11 @@ $$
 | $1/4$ · [Thm. 11](#theorem-11) | $\pm\pi/2$ | $\Delta_4^{(2)}\ge\chi d_4^{(2)}$ | All wave vectors | Unique minimizing wave vector $(\pi,\pi)$ modulo $2\pi$ |
 | $1/2$ · [Thm. 10](#theorem-10) | $\pi$ | $\Delta_2\sim c_{\rm D}\lvert b\rvert^{3/2}$ | Uniform flux $\pi+b$, $b\to0$ | $c_{\rm D}=\zeta(3/2)/(\sqrt2\,\pi^2)$ |
 
-The bulk ratios use periodic plaquette fields of arbitrary mean flux. The superscript $(2)$ denotes the quadratic term about the reference field. The interval bounds for $\gamma_q$ are derived in the [bulk-ratio appendix](research/ratios.md).
+The bulk ratios allow arbitrary mean flux. A superscript $(2)$ denotes the quadratic term at the reference field. The [bulk-ratio appendix](research/ratios.md) derives the intervals for $\gamma_q$.
 
 ## 2. Finite certificates for relative bounds
+
+To turn a strict defect bound into a sum of squares, we reflect a finite block and average over its translates. Only terms near a fold change. The proof arranges for those terms to vanish to second order at the constant fields, so the error can be absorbed in the defect.
 
 Let $\langle\cdot\rangle$ denote the spatial mean on any periodic configuration of circle variables on $\mathbb Z^d$. For a finite nonempty set $S$ of reference values on the unit circle, set $P(z)=\prod_{s\in S}(z-s)$ and
 $$
@@ -77,7 +85,7 @@ First take $d_0=D$. Since the relative ratio is bounded below, $f$ is stationary
 $$
  izP'(z)r_j(z)\equiv a_j(z)\pmod{P(z)}.
 $$
-The roots of $P$ are simple and nonzero, so $izP'(z)$ and $z$ are invertible modulo $P$. The real Laurent polynomial $L_j(z)=\Re(P(z)r_j(z))$ has value zero and angular derivative $a_j$ at the wells. Stationarity gives $\sum_j a_j(s)=0$ for each $s$, so $\sum_j r_j=0$. Subtracting $\sum_j L_j(z_j)$ leaves the spatial mean unchanged. A coordinate reflection only permutes the summands in this correction. We use the resulting representative of $f$, whose value and every first derivative vanish at each well.
+The roots of $P$ are simple and nonzero, so $izP'(z)$ and $z$ are invertible modulo $P$. The real Laurent polynomial $L_j(z)=\Re(P(z)r_j(z))$ has value zero and angular derivative $a_j$ at the wells. Since $\sum_j a_j(s)=0$ at each well, $\sum_j r_j=0$. We can therefore subtract $\sum_j L_j(z_j)$ without changing the spatial mean. Reflections permute the summands, so the corrected $f$ is still reflection invariant and now vanishes through first order at every well.
 
 #### Reflection and the boundary error
 
@@ -87,7 +95,7 @@ Averaging $B_M$ over translations of the original block gives
 $$
  \langle B_M\rangle=\langle F\rangle+\langle C_M\rangle .
 $$
-Indeed, translate each center of the reflected configuration to its original site and replace each offset in $F$ by its folded displacement. The fold is $1$-Lipschitz in each coordinate, so all displacements stay in $Q$. Away from the folds the substitution is a coordinate reflection or the identity. Invariance of $F$ makes the difference zero there. The remaining fraction of centers is at most $2dR/M$. The differences at these centers come from a fixed finite set of polynomials on $Q$, each vanishing through first order at the constant wells.
+To see where $C_M$ comes from, send each center of the reflected configuration back to its original site and fold the offsets of $F$ along with it. The fold is $1$-Lipschitz in each coordinate, so the displacements stay in $Q$. Away from a fold, reflection invariance makes the difference zero. At most a fraction $2dR/M$ of centers contribute, and their contributions belong to a fixed finite set of polynomials on $Q$. Each vanishes through first order at the constant wells.
 
 Define $D_Q$ as the average of $|P|^2$ over sites of $Q$ plus, for each positive coordinate direction, the average squared chord over its internal edges. Thus $\langle D_Q\rangle=\langle D\rangle$. The zeros of $D_Q$ are the constant wells on $Q$, and its angular Hessian at each is positive definite. Taylor's theorem near the wells and compactness away from them bound every difference by a constant times $D_Q$. Consequently $|C_M|\le K D_Q/M$ pointwise with $K$ independent of $M$. Take $M$ large enough that
 $$
@@ -105,7 +113,7 @@ The entries generate the ideal $\mathcal I$ of its constant wells in the complex
 
 On the torus, $\bar v=Uv$ for a diagonal unitary Laurent matrix $U$ with entries $\overline{P(0)}\,z_1^{-|S|}$ and $-1/(z_jz_1)$ for $j\ge2$. Thus $h=v^*U^*Cv$. Since $h$ is real, Hermitian symmetrization gives $h=v^*Bv$ with $B=B^*$. Replacing $B$ by $(B+U^*\bar B U)/2$ also preserves $h$. At a well the angular Jacobian $J$ of $v$ is invertible over $\mathbb C$ and satisfies $\bar J=UJ$. With the new $B$, the matrix $J^*BJ$ is real symmetric and equals half the angular Hessian of $h$. Hence $B$ is positive definite near each well.
 
-The addition $L(\|v\|^2 I-vv^*)$ to $B$ preserves $v^*Bv$. Outside the well neighborhoods both $\|v\|$ and $h/\|v\|^2$ are bounded below by positive constants. In the decomposition along $v$ and perpendicular to it, the latter quotient is the first diagonal entry. The addition increases the perpendicular block by $L\|v\|^2 I$. The Schur complement then gives a positive definite matrix on the whole torus for a sufficiently large integer $L$.
+Outside the well neighborhoods, both $\|v\|$ and $h/\|v\|^2$ have positive lower bounds. In the decomposition along $v$ and perpendicular to it, $h/\|v\|^2$ is the first diagonal entry of $B$. Adding $L(\|v\|^2 I-vv^*)$ raises the perpendicular block by $L\|v\|^2 I$ and preserves $v^*Bv$. The Schur complement gives positivity on the whole torus for a sufficiently large integer $L$.
 
 Write this positive matrix as $B(z)=\sum_k B_k z^k$. For $\mathcal J=\{0,\ldots,m-1\}^N$, let $n_k$ count pairs $(\alpha,\beta)\in\mathcal J^2$ with $\beta-\alpha=k$. For $m$ larger than every coordinate frequency, set
 $$
@@ -130,7 +138,7 @@ $$
 $$
 For $b<\gamma$, some such $F_\epsilon$ also satisfies $\langle F_\epsilon-(b+\epsilon)d_0\rangle=\sum_j\langle|v_j|^2\rangle$ with finitely many local Laurent polynomials $v_j$. The appendix gives the rational Gram version and the hypotheses under which $\gamma$ can be computed to any prescribed accuracy. [Spectral reduction](research/spectral.md)
 
-**Proof sketch.** Smooth $f_\mu$ within the interval where the spectral mass is controlled. The smoothing error is bounded by the width of the smoothing region times $A\langle D\rangle$. Subtract the constant and first derivatives at the references from each Chebyshev term. The linear corrections cancel in the full series by stationarity along the uniform family. Taylor's theorem bounds the centered terms by a polynomial in the order times $\langle D\rangle$. The rapid decay of the smoothed Chebyshev coefficients then gives a finite relative approximation. Apply Theorem 1 with $0<2\epsilon<\gamma-b$.
+**Proof sketch.** Smooth $f_\mu$ only in the interval where the spectral mass is controlled. The error is at most the width of the smoothing region times $A\langle D\rangle$. Subtract the constant and first-order terms at the references from each Chebyshev term. Stationarity along the uniform family cancels the linear corrections in the full series. Taylor's theorem bounds the centered terms by $\langle D\rangle$ times a polynomial in the order, which the decay of the smoothed Chebyshev coefficients absorbs. Truncate the series and apply Theorem 1 with $0<2\epsilon<\gamma-b$.
 
 ## 3. The magnetic problem and the gap test
 
@@ -150,7 +158,7 @@ In the $\pi$-flux gauge with vertical phases $(-1)^x$, a two-column Bloch matrix
 $$
  E_\pm=\pm2\sqrt{\cos^2 k_x+\cos^2 k_y}
 $$
-meet linearly when both cosines vanish. Every fixed neighborhood of zero carries positive spectral mass at the reference, where $D$ vanishes. This is the gapless case treated by determinant reflection in §6.
+meet linearly when both cosines vanish. Every fixed neighborhood of zero carries positive spectral mass even at the reference, where $D$ vanishes. Thus the mass bound in Theorem 2 fails at half filling. Section 6 uses a comparison of determinants at imaginary frequency.
 
 At one third the polynomial $P_3(E)=E^3-6E$ takes values in $[-4,4]$ on the uniform spectrum. The first gap is $(-2,1-\sqrt3)$. At one quarter the polynomial is $P_4(E)=E^4-8E^2+4$, and the first gap is $(-\sqrt{4+\sqrt8},-\sqrt{4-\sqrt8})$. In each gap we choose the chemical potential so that the grand potential is stationary under a uniform flux change.
 
@@ -172,11 +180,11 @@ $$
 $$
 At quarter filling the canonical energy excess satisfies the same bound. The periodic minimizers are the two uniform quarter-flux fields. [Proof](research/quarter-ratio.md)
 
-For an occupation matrix $0\le\Gamma\le I$ with $\tau\Gamma=\rho$, the variational principle gives $\tau H\Gamma\ge\mu_q\rho+\tau f_{\mu_q}(H)$. The filled first band of $U_q$ attains equality at $\rho=1/q$. Subtraction of its energy gives the canonical bounds. Vanishing of the local penalties forces each adjacent pair to be at the same reference flux, and hence the flux is constant.
+For an occupation matrix $0\le\Gamma\le I$ with $\tau\Gamma=\rho$, the variational principle gives $\tau H\Gamma\ge\mu_q\rho+\tau f_{\mu_q}(H)$. At $\rho=1/q$, the filled first band of $U_q$ attains equality. Subtract its energy to get the fixed-filling bounds. Equality forces the penalties to vanish, which puts neighboring plaquettes at the same reference flux. Connectedness fixes the orientation across the lattice.
 
 ### Spectral comparison and local squares
 
-Let $T_q$ be the sum of the four straight $q$-step transports. The residual $R_q=P_q(H)-T_q$ vanishes in the uniform field. Direct path enumeration gives $\tau R_3^2=24h_3$ and $\tau R_4^2\le416h_4+16G$. These residuals also control the spectral mass near the chemical potentials. On an eigenvector of $H$ in an interval where $|P_q(E)|\ge4+\eta$, the residual norm is at least $\eta$ times the vector norm, since $\|T_q\|\le4$.
+The uniform dispersion suggests comparing $P_q(H)$ with $T_q$, the sum of the four straight $q$-step transports. The residual $R_q=P_q(H)-T_q$ vanishes in the uniform field. For general fields, path enumeration gives $\tau R_3^2=24h_3$ and $\tau R_4^2\le416h_4+16G$. To control the spectral mass near $\mu_q$, take an eigenvector of $H$ with eigenvalue $E$ in an interval where $|P_q(E)|\ge4+\eta$. Since $\|T_q\|\le4$, the residual norm is at least $\eta$ times the eigenvector norm.
 
 In the finite spectral comparison, pair eigenvectors of self-adjoint $X,Y$ on $V$ sites with weights $|\langle v_x,w_y\rangle|^2/V$. Then $(P(x)-y)^2x^iy^j$ averages to $V^{-1}\operatorname{Tr}(X^i RY^jR)$, where $R=P(X)-Y$. This follows from $\langle v_x,Rw_y\rangle=(P(x)-y)\langle v_x,w_y\rangle$. At one third take $X=H$, $Y=T_3$ and $P=P_3$. At one quarter interpolate in $X=H^2-4I$, with $Y=T_4$ and $P(X)=X^2-12I$. The interpolants match the occupied energy and its first derivative at the uniform inverse branches. The signed remainder multipliers preserve the mixed moments in the pairing.
 
@@ -187,7 +195,7 @@ $$
  0&\le5606\delta-15201h_3-950\xi-\mathcal R .
  \end{aligned}
 $$
-The second inequality makes the first right-hand side at least $1000h_3$. At one quarter, a strip bound for the long walks and fourteen eight-step Gram blocks give $10^6\Delta_4\ge1100(G+h_4)$. In both cases the local identities are verified by exact coefficient comparison after translation and square-symmetry averaging. Periodic lifts with rational mean flux suffice for the trace calculation. Continuity of each closed-walk average and uniform polynomial approximation of $f_{\mu_q}$ extend the comparison to arbitrary mean flux. [One-third estimates](research/third.md) · [Quarter-flux estimates](research/global-sos.md)
+The two inequalities give $10^6\Delta_3\ge1000h_3$. At one quarter, the strip bound and fourteen eight-step Gram blocks give $10^6\Delta_4\ge1100(G+h_4)$. We verify the local identities by comparing exact coefficients after averaging over translations and square symmetries. The trace calculation uses periodic lifts at rational mean flux. Each closed-walk average is continuous in the phases, so uniform polynomial approximation of $f_{\mu_q}$ extends the result to arbitrary mean flux. [One-third estimates](research/third.md) · [Quarter-flux estimates](research/quarter-ratio.md)
 
 ### The cost of a prescribed interface
 
@@ -199,7 +207,11 @@ $$
 
 Here $G=0$ and $L^2h_4$ counts unlike adjacent face pairs, of which there are $2L$. Cutting the torus into two uniform regions gives a rank bound proportional to the interface length, so polynomial trace limits pass to the grand potential. Maximizing the resulting surface excess over the closed uniform gap enforces fixed particle number. An eight-site formula and integer spectral bounds give the stated interval for the prescribed wall. [Wall calculation](research/straight-walls.md)
 
-## 5. From bulk cost to exact finite decisions
+<a id="5-from-bulk-cost-to-exact-finite-decisions" name="5-from-bulk-cost-to-exact-finite-decisions"></a>
+
+## 5. Finite ground states and winding paths
+
+The plane bound charges every defect. To use it on a torus, we compare the finite spectral trace with the trace on the periodic lift. Walks shorter than the shorter side have the same trace contribution in both calculations. The difference comes from walks long enough to wind around the torus.
 
 For $q=3,4$, consider $M\times N$ periodic rectangles with $q\mid MN$, aspect ratio at most $K$ and $n=\min(M,N)$. Let $E(A)$ be the sum of the lowest $MN/q$ levels, $E_*$ its unrestricted minimum and $E_U$ its minimum at uniform reference flux $\pm2\pi/q$ with both twists free.
 
@@ -207,9 +219,9 @@ For $q=3,4$, consider $M\times N$ periodic rectangles with $q\mid MN$, aspect ra
 
 **Theorem 5 (finite transfer).** There exist $C,c>0$ and $n_0$, depending only on $q,K$, such that for $n\ge n_0$ all fields satisfy $E(A)\ge E_U-Ce^{-cn}$. Every field with $E(A)\le E_U$ is within $Ce^{-cn}$ in maximum bond angle of a uniform reference, up to gauge, twists and orientation. Every minimizer admits a representative whose increment from that reference has periods dividing $q/\gcd(q,N)$ horizontally and $q/\gcd(q,M)$ vertically. [Proof](research/transfer.md)
 
-Smoothing the occupation function and comparing traces of walks shorter than $n$ gives a first estimate on the defect density of a competitive field. Its plaquettes are then close to a single orientation. Their angle deviations sum to a multiple of $2\pi$ whose magnitude is eventually less than $2\pi$, so the sum is zero. A competitive constant field therefore already has reference flux, and $E_U$ is the best energy over all constant plaquette fields for large $n$. Inside the gap neighborhood a convergent sign expansion improves the trace estimate to exponential order. The bulk bound gives strict convexity transverse to gauge directions at fixed twists. Averaging over translations that preserve the reference gauge class gives the period reduction.
+Smoothing the spectral energy function bounds the total defect of any field that competes with the uniform field. Its plaquettes are close to a single orientation. Their angle deviations sum to a multiple of $2\pi$, and for large $n$ the sum has magnitude less than $2\pi$. This forces the sum to vanish and puts any competitive constant field at the reference flux. Once the field is close enough for the gap to stay open, a convergent expansion of the sign function makes the trace error exponentially small. The bulk bound gives strict convexity in directions transverse to gauge changes at fixed twists. We can then average over the translations that preserve the reference gauge class.
 
-The general rectangle proof leaves $n_0,C,c$ implicit. The quarter-filled square proof uses the bulk margin $d_4/2000$ and explicit trace and transverse Hessian estimates to obtain the threshold $512$ for the period reduction and the stated bounds.
+For quarter-filled squares, the margin $d_4/2000$ and explicit bounds on the trace and Hessian errors give the threshold $512$ for period reduction.
 
 <a id="theorem-6" name="theorem-6"></a>
 
@@ -222,7 +234,7 @@ $$
  C_1=\frac{2-2\sqrt2 R}{12\pi\sqrt{3\sqrt2}},\qquad
  C_2=\frac{2\sqrt2-2R}{12\pi\sqrt{3\sqrt2}}.
 $$
-Here $\kappa_3\ge9/4000$ is the Hessian of the plane occupied energy density in a unit mean-zero variation of the three column phases. The leading coefficient is positive for either residue. The relative error is uniform for each fixed aspect bound. The proof yields strict inequality for large $k$, with the threshold implicit in the error estimate. [Current and energy gain](research/transfer.md)
+Here $\kappa_3\ge9/4000$ is the Hessian of the plane occupied energy density in a unit mean-zero variation of the three column phases. Both residues give a positive leading coefficient, and the error is uniform for a fixed aspect bound. [Current and energy gain](research/transfer.md)
 
 <a id="theorem-7" name="theorem-7"></a>
 
@@ -233,11 +245,13 @@ $$
 $$
 The distance is minimized over gauges, twists and both uniform orientations. As $m$ tends to infinity through odd integers, $(E_U-E_*)/r_4^m$ tends to a positive constant of about $4.23$. Consequently every minimizer is nonuniform on sufficiently large squares with $L=4k+2$. [Proof, limiting constant and optimal twists](research/global-sos.md)
 
-At quarter filling, a one-step translation multiplies the transverse cycle phase of a uniform field by $\exp(\pm iL\pi/2)$. If $4\mid L$, every such translation preserves both twists, so the explicit square proof can average over all translations and recover a uniform field. If $L=4k+2$, averaging uses translations by two in each direction. In the resulting two-periodic cell the leading winding currents couple to the stripe modes. Optimizing these modes and the two twists gives the exponential gain in Theorem 7.
+Translate a uniform quarter-flux field by one step. The transverse cycle product acquires a factor $\exp(\pm iL\pi/2)$. When $4\mid L$, this factor is one and we can average over all translations at fixed twists. The average removes the mean-zero bond increment. When $L=4k+2$, a single step reverses the transverse cycle product, and the averaging argument uses two-step translations. In the resulting cell, the leading winding currents drive a stripe modulation. Optimizing that response together with the twists gives the gain in Theorem 7.
 
 ## 6. Half filling and the limits of linear response
 
 ### Half filling without a spectral gap
+
+The half-filled comparison starts with a log determinant at imaginary frequency. Its integral gives the energy bound even with the Dirac points at the Fermi level.
 
 <a id="theorem-8" name="theorem-8"></a>
 
@@ -247,7 +261,7 @@ $$
 $$
 On an $M\times N$ torus with both sides even and at least four, the total half-filled energy excess above the best uniform $\pi$ field is at least $c_0MN d_2$. The minimizers have face products $-1$ and straight cycle products $(-1)^{M/2-1}$ horizontally and $(-1)^{N/2-1}$ vertically. These products specify one gauge class. For the well $S=\{-1\}$, the defect in Theorem 1 satisfies $2d_2\le\langle D\rangle\le18d_2$. [Proof](research/half.md)
 
-Lieb and Loss studied determinant optimization for flux problems on planar graphs [[18]](#ref-18). Here the comparison is at each positive imaginary frequency. Integrating the resulting inequality gives the half-filled energy bound even when the reference bands touch.
+Lieb and Loss studied determinant optimization for flux problems on planar graphs [[18]](#ref-18). The frequency-dependent comparison extends to anisotropic hopping and matrix-valued links.
 
 <a id="theorem-9" name="theorem-9"></a>
 
@@ -264,7 +278,7 @@ $$
 $$
 The half-filled energy excess is at least $c_0\mathcal D/\Omega^3$. Summing over the odd Matsubara frequencies also bounds the positive-temperature grand-potential excess at zero chemical potential. [Determinant comparison](research/half.md)
 
-Reflect across a pair of opposite cuts normal to direction $j$. For the two compressed half-resolvents $X,Y$, the average reflected log determinant gains at least $\|X-Y\|_F^2/[2(1+a_j^2/t^2)^2]$. Choosing a cut pair of maximal defect bounds the mismatch at depth $h$ by $2h+1$ times the boundary mismatch. A Schur recursion then estimates the loss from the deeper layers at high frequency. Maximizing the log determinant plus a trial multiple of the total defect converts the cut estimate into the volume inequality. Integrating the scalar case over frequency proves the torus inequality in Theorem 8.
+Across two opposite cuts normal to direction $j$, let $X,Y$ be the compressed half-resolvents. Reflection increases the average log determinant by at least $\|X-Y\|_F^2/[2(1+a_j^2/t^2)^2]$. Choose a cut pair with maximal defect. The mismatch at depth $h$ is then at most $2h+1$ times the boundary mismatch. At high frequency a Schur recursion bounds the loss from deeper layers. Maximizing the log determinant plus a multiple of the total defect turns the cut estimate into a volume inequality. Integrating the scalar case gives the torus bound in Theorem 8.
 
 <a id="theorem-10" name="theorem-10"></a>
 
@@ -281,11 +295,11 @@ Tan and Thouless obtained the $3/2$ law by discrete Dirac analysis [[6]](#ref-6)
 
 *Figure 2. Uniform shifts from $\pi$ flux at half filling.* The dashed curves are the $c_{\rm D}|b|^{3/2}$ energy excess and the $2c_{\rm D}/\sqrt{|b|}$ cost per unit defect. The points are finite Bloch-mesh values at positive $b$. [Numerical values](verification/dirac-sites.txt) · [Plot source](tools/plot_half.py)
 
-Reflection makes the low-frequency determinant deficit nonnegative. Keeping $t\ge\sqrt5$ in the scalar unit-hopping model retains the lower bound $c_0d_2$ and gives a smooth spectral function. Theorem 1 supplies a finite sum-of-squares certificate for any strict submargin of $c_0$ after relative approximation of this high-frequency part. In this way the lower bound combines a local certificate with the sign of the omitted frequencies. [One-sided reduction](research/dirac.md#6-a-one-sided-replacement)
+The low-frequency determinant deficit is nonnegative by reflection. In the scalar unit-hopping model, the frequencies $t\ge\sqrt5$ already give the bound $c_0d_2$. Their integral is a smooth spectral function. Approximate this part relative to the defect and apply Theorem 1 to obtain a finite certificate for any strict submargin of $c_0$. [One-sided reduction](research/dirac.md#6-a-one-sided-replacement)
 
 ### The quarter-filled Hessian and the bulk ratio
 
-At quarter filling the reference gap permits a Hessian in the flux variables. The smallest quadratic ratio occurs at the alternating mode. A uniform shift coupled to that mode lowers the full ratio.
+With the quarter-filled gap open, we can ask which perturbation costs the least per unit defect. The Hessian selects the checkerboard mode. The full energy has a mixed term coupling that mode to the mean flux, which lets the ratio fall below its quadratic minimum.
 
 <a id="theorem-11" name="theorem-11"></a>
 
@@ -313,23 +327,23 @@ Let $A,B,C$ be the coefficients of $b^2,bt^2,t^4$ in $\Delta_4-\chi d_4$ at $\Ph
 
 ## 7. Growing boxes and open questions
 
-The bulk lower bounds extend to arbitrary link phases restricted to an open rectangle $\Lambda$. Periodize the bonds by adding seams. The plane spectral trace per cell of this lift is the average of the finite spectral traces over both Bloch twists. In each fiber the seams change the matrix by trace norm $O(|\partial\Lambda|)$. The variational formula for $\operatorname{Tr} f_{\mu_q}$ gives the same bound on the change in grand potential. All interior defect terms agree with those of the periodized field. If $N$ is a nearest integer to $|\Lambda|/q$ and $D_{q,\Lambda}$ is the sum of the interior defect terms in the normalization of §1, then
+For an open rectangle $\Lambda$ with arbitrary link phases, add seams to periodize the bonds. The plane trace per cell is the average of the finite traces over both Bloch twists. At each twist, the seams change the hopping matrix by $O(|\partial\Lambda|)$ in trace norm. By the variational formula for $\operatorname{Tr} f_{\mu_q}$, the grand potential changes by at most the same order. The defect terms in the interior are unaffected by the seams. Let $D_{q,\Lambda}$ sum these terms in the normalization of §1 and take $N$ to be a nearest integer to $|\Lambda|/q$. Then
 $$
  E_N(H_\Lambda)-|\Lambda|e(U_q)
  \ \ge\ c_qD_{q,\Lambda}-C|\partial\Lambda|,
  \qquad (c_2,c_3,c_4)=(c_0,0.001,0.0011).
 $$
-Indeed, $E_N(H_\Lambda)\ge\mu_qN+\operatorname{Tr}f_{\mu_q}(H_\Lambda)$ and $e(U_q)=\mu_q/q+\tau f_{\mu_q}(H_{U_q})$. Rounding $|\Lambda|/q$ changes the chemical potential term by a bounded amount. The comparison controls defects of positive density along growing boxes. Identifying nonperiodic ground states with zero defect density requires a local energy comparison.
+Use $E_N(H_\Lambda)\ge\mu_qN+\operatorname{Tr}f_{\mu_q}(H_\Lambda)$ and $e(U_q)=\mu_q/q+\tau f_{\mu_q}(H_{U_q})$. Rounding $|\Lambda|/q$ changes the chemical potential term by a bounded amount. When the surface-to-volume ratio tends to zero, the estimate controls defects of positive density. For defects on the scale of the perimeter or smaller, ground-state stability requires a local energy comparison.
 
-The exact all-period ratios remain open. At one quarter the trial field suggests minimizing over its mean flux and modulation amplitude together. Does that family attain the unrestricted infimum? At half filling, does the lower bound from the high-frequency integral approach the sharp ratio as the cutoff tends to zero? [Open problems](OPEN_PROBLEMS.md)
+At quarter filling, it remains to determine whether optimizing the checkerboard amplitude and the mean flux attains the infimum over all periods. At half filling, we can ask whether the high-frequency lower bound approaches the sharp ratio as the cutoff tends to zero. [Open problems](OPEN_PROBLEMS.md)
 
 ### Proof data
 
-The linked appendices contain the spectral reduction and the proofs of the flux theorems. The Gram matrices, exact coefficient checks and interval calculations are included with the source. The [verification record](VERIFICATION.md) identifies the analytic steps, the exact computations and the individual identities checked in Lean.
+The proof appendices are linked at the theorems. The source includes the Gram matrices, exact coefficient checks and interval calculations. The [verification record](VERIFICATION.md) lists the identities checked in Lean.
 
 ### Use of AI
 
-OpenAI Codex assisted with the literature search, development and review of proofs, preparation of the manuscript, and execution of the computational checks. The author takes full responsibility for the accuracy and integrity of the manuscript, including material prepared with AI assistance.
+OpenAI Codex assisted with the literature search, the development and review of proofs, the writing of the manuscript and the computational checks. The author takes responsibility for the manuscript.
 
 ## References
 
