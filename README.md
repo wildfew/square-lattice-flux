@@ -2,7 +2,7 @@
 
 **[Read the paper (PDF)](PAPER.pdf) · [Download the paper (PDF)](https://github.com/wildfew/square-lattice-flux/releases/download/v1.0/PAPER.pdf)**
 
-[Cite on Zenodo](https://doi.org/10.5281/zenodo.24787504)
+[Cite on Zenodo](https://doi.org/10.5281/zenodo.24815100)
 
 ## Lieb’s quarter-filling question
 
